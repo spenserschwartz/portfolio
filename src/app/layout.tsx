@@ -18,7 +18,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>
+      Maintenance Mode
+      {/* <body className={inter.className}>
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
@@ -26,7 +27,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <div className="flex h-full min-h-screen bg-zinc-50 dark:bg-black">
-            {/* Inner Layout */}
+           
             <>
               <div className="fixed inset-0 flex justify-center sm:px-8">
                 <div className="flex w-full max-w-7xl lg:px-8">
@@ -41,7 +42,7 @@ export default function RootLayout({
             </>
           </div>
         </ThemeProvider>
-      </body>
+      </body> */}
     </html>
   );
 }
