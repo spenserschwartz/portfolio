@@ -17,7 +17,8 @@ import { GitHubIcon, LinkedInIcon, MailIcon } from "@/icons";
 export default function Home() {
   return (
     <div>
-      <Container className="mt-9">
+      Maintenance Mode
+      {/* <Container className="mt-9">
         <div className="max-w-2xl">
           <ZoomInUpWrapper>
             <h1 className="text-4xl font-bold tracking-tight text-zinc-800 dark:text-purple-400 sm:text-5xl">
@@ -80,7 +81,7 @@ export default function Home() {
             </div>
           </FadeUpWrapper>
         </div>
-      </Container>
+      </Container> */}
     </div>
   );
 }
